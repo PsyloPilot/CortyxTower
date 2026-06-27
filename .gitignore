@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg-info/
+*.egg
+*.log
+
+# Virtual Environments
+venv/
+.venv/
+
+# Environment variables
+.env
+
+# FastAPI / Uvicorn
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+.cache/
+*.cache
+*.mypy_cache/
+*.pytest_cache/
+*.ruff_cache/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Config overrides
+config.local.yaml
+secrets.yaml
+
+# Generated files
+logs/
+tmp/
+dist/
+build/
+.cortyxtower/

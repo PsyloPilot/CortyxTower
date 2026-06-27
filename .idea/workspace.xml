@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="f7ae330d-f4f3-42c0-b436-8c0d2beeaf88" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.cortyxtower/cache/retrieval_cache.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.cortyxtower/embeddings/index.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.cortyxtower/embeddings/vectors.bin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.cortyxtower/graph/edges.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.cortyxtower/graph/nodes.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.env.example" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/CortyxTower.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/context.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/api/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/api/v1.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/config.yaml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/config/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/backend_cloud.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/backend_gemini.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/backend_groq.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/backend_hugface.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/backend_lmstudio.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/backend_ollama.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/backend_openrouter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/base_backend.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/backends/manager_backends.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/clusters/manager_clusters.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/context/loader_context.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/memory/memory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/registry/__init__.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/registry/model_registry_openrouter.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/core/routingengine/router.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/memory/graph.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/cortyxtower/memory/schema.sql" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/architecture_rules_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/clouds/free_openrouter_models_may_2026.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/code_style_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/decisions_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/file_structure_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/glossary_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/knowledge_base_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/naming_conventions_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/roadmap_cortyxtower_memory.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pyproject.toml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../CortyxTowerTUI/LICENSE" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/../CortyxTowerTUI/pyproject.toml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0
+}</component>
+  <component name="ProjectId" id="3DNRqaErF37j1KR0P0KI420R7ZZ" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.backend_openrouter.executor": "Run",
+    "Python.main.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "master",
+    "last_opened_file_path": "D:/Code/CortyxTower",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Code\CortyxTower" />
+      <recent name="D:\Code\CortyxTowerTUI" />
+      <recent name="D:\Code\CortyxTower\cortyxtower\core\registry" />
+      <recent name="D:\Code\CortyxTower\cortyxtower\backends" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Code\CortyxTowerTUI\cortyxtower_tui\cli" />
+      <recent name="D:\Code\CortyxTowerTUI\cortyxtower_tui\client" />
+      <recent name="D:\Code\CortyxTowerTUI\cortyxtower_tui" />
+      <recent name="D:\Code\CortyxTower\cortyxtower\tui\layout" />
+      <recent name="D:\Code\CortyxTower\cortyxtower\tui\theme" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="main" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="CortyxTower" />
+      <option name="ENV_FILES" value="" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/cortyxtower" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <option name="RUN_TOOL" value="" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/cortyxtower/main.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.main" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-f2b7a9f6281b-6e1f45a539f7-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.29346.142" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="f7ae330d-f4f3-42c0-b436-8c0d2beeaf88" name="Changes" comment="" />
+      <created>1778120732447</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1778120732447</updated>
+    </task>
+    <servers />
+  </component>
+</project>

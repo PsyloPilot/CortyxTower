@@ -1,0 +1,40 @@
+[project]
+name = "cortyxtower"
+version = "0.1.0"
+description = "CortyxTower – Modular LLM Orchestrator with routing, memory, context, and multi-backend inference."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "PsyloPilot" }
+]
+requires-python = ">=3.10"
+
+dependencies = [
+    "fastapi>=0.110.0",
+    "uvicorn>=0.29.0",
+    "pydantic>=2.6.0",
+    "pyyaml>=6.0.0",
+    "requests>=2.32.0",
+    "httpx>=0.27.0"
+]
+
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Framework :: FastAPI",
+    "Environment :: Web Environment",
+    "Operating System :: OS Independent"
+]
+
+[project.urls]
+Homepage = "https://github.com/PsyloPilot/CortyxTower"
+Repository = "https://github.com/PsyloPilot/CortyxTower"
+Issues = "https://github.com/PsyloPilot/CortyxTower/issues"
+
+
+[tool.setuptools]
+package-dir = { "" = "." }
+
+[tool.setuptools.packages.find]
+include = ["cortyxtower*"]

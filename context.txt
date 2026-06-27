@@ -1,0 +1,105 @@
+CORTYX TOWER CONTEXT BLOCK — RESTORE PROJECT STATE
+
+Project Name: CortyxTower
+Type: AI Developer Orchestrator
+Goal: A modular, scalable, hybrid AI orchestration system with multi-backend routing, long-term memory, context loading, agent workflows, and tool execution.
+
+Core Vision:
+- Local + remote model orchestration
+- Multi-backend routing (Ollama, LM Studio, Cloud)
+- Context-aware code understanding
+- Long-term memory graph (SQLite)
+- Agent system with tools and workflows
+- Git awareness and project graph
+- FastAPI backend + CLI frontend
+- Modular, future-proof architecture
+
+Feature Set:
+1. Core Features (MVP)
+   - Multi-backend routing
+   - Context loader
+   - Tools system
+   - Agent loop
+   - Memory graph (SQLite)
+   - FastAPI backend
+   - Config system
+   - CLI integration
+
+2. Advanced Features
+   - Git awareness
+   - Project dependency graph
+   - Semantic search
+   - Multi-agent routing
+   - Workflows (Fix Bug, Add Feature, Refactor Module)
+   - Patch engine
+   - Task memory
+
+3. Optional Features
+   - Inline buttons (IDE)
+   - Autocomplete
+   - AI debugger
+   - AI test generator
+   - AI commit messages
+   - AI code search
+
+Coding Style:
+- English only for code, comments, docs
+- snake_case for functions/variables
+- PascalCase for classes
+- 4-space indentation
+- Max line length 100
+- Full type hints
+- Google-style docstrings
+- Logging via Python logging module
+- No print() in production
+- Commit format: type(scope): message
+
+Project Folder Structure:
+
+CortyxTower/
+├── CODE_STYLE.md
+├── README.md
+├── requirements.txt
+├── memory.db
+│
+├── cortyxtower/
+│   ├── api/
+│   │   └── v1/ask.py
+│   │
+│   ├── core/
+│   │   ├── router.py
+│   │   ├── context.py
+│   │   ├── agent.py
+│   │   ├── workflow.py
+│   │   ├── graph.py
+│   │   ├── memory.py
+│   │   └── tools.py
+│   │
+│   ├── backends/
+│   │   ├── ollama.py
+│   │   ├── lmstudio.py
+│   │   └── cloud.py
+│   │
+│   ├── config/
+│   │   ├── loader.py
+│   │   └── defaults.yaml
+│   │
+│   ├── utils/
+│   │   ├── logging.py
+│   │   └── file_utils.py
+│   │
+│   └── main.py
+│
+└── cli/
+    └── cortyx_cli.py
+
+Architecture Summary:
+- API layer: FastAPI endpoints (thin)
+- Core layer: routing, context, memory, graph, tools, agent, workflows
+- Backend layer: Ollama, LM Studio, Cloud
+- Memory: SQLite long-term graph (nodes + edges)
+- Routing: capability-based + fallback
+- Tools: code analysis, git tools, search tools
+- Agent: planner → tool calls → reasoning → patch generation
+
+End of Context Block.

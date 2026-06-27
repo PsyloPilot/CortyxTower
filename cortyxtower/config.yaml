@@ -1,0 +1,23 @@
+backend_priority:
+  - ollama
+  - lmstudio
+  - cloud
+
+backend_urls:
+  ollama: "http://localhost:11434/api/generate"
+  lmstudio: "http://localhost:1234/v1/chat/completions"
+  cloud: "https://openrouter.ai/api/v1/chat/completions"
+
+models:
+  ollama: "llama3.1:8b"
+  lmstudio: "lmstudio-community/llama-3.1-8b-instruct"
+  cloud: "anthropic/claude-3.5-sonnet"
+
+memory:
+  max_entries: 50
+  summary_threshold: 10
+
+agents:
+  default:
+    temperature: 0.2
+    max_tokens: 4096
